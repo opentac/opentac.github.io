@@ -6,6 +6,8 @@ description: Configure adaptive taxel selection, compare fixed and grow modes, a
 
 OpenTac-Xampling reduces the number of taxel reads required per frame by concentrating measurements around contact. A coarse-to-fine search identifies taxels above a threshold, then expands into their neighbours. This trades complete spatial sampling in each frame for a higher update rate when contact occupies only part of the sensor.
 
+Xampling is based on Adaptive Compressive Tactile Subsampling (ACTS). The ACTS website explains the [algorithm step by step](https://aslepyan.github.io/CompressiveTactileSubsampling/how-it-works/#adaptive) and includes an [interactive demonstration](https://aslepyan.github.io/CompressiveTactileSubsampling/#demo) of adaptive sampling and reconstruction.
+
 <figure class="ot-clip" style="max-width: 34rem; margin: 1.2em auto 1.6em">
 <div class="ot-media">
   <video data-loop muted loop playsinline preload="none" poster="../../assets/loops/xampling.jpg"
